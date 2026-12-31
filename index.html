@@ -1,537 +1,954 @@
-
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en">
 <head>
-  <meta name="google-site-verification" content="NDMIaXdF7BC4AD7OyV-RF9Ecr-vor2gRSUZUq4RWBPg" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09080e">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="THE KING STUDIO — Ideas Become Reality. A creative technology studio building AI, games and digital experiences.">
+  <meta name="google-site-verification" content="NDMIaXdF7BC4AD7OyV-RF9Ecr-vor2gRSUZUq4RWBPg">
+  <title>THE KING STUDIO | Ideas Become Reality</title>
+  <link rel="canonical" href="https://the-king-studio.thekingstudio.workers.dev/">
+  <meta property="og:title" content="THE KING STUDIO | Ideas Become Reality">
+  <meta property="og:description" content="A creative studio where ideas become reality.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://the-king-studio.thekingstudio.workers.dev/">
+  <meta name="color-scheme" content="dark">
 
-<title>THE KING STUDIO | THE KING Official Website</title>
-<meta name="description" content="THE KING STUDIO is a creative technology studio developing AI applications, games, music and digital experiences. Discover Lingo AI and the world of THE KING. Ideas Become Reality.">
-<meta name="author" content="THE KING STUDIO">
-<meta name="robots" content="index, follow">
-<meta name="application-name" content="THE KING STUDIO">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link rel="canonical" href="https://the-king-studio.kingmah780.workers.dev/">
+  <style>
+    :root {
+      --bg: #090910;
+      --bg-soft: #10101b;
+      --card: #151522;
+      --purple: #8055ff;
+      --purple-light: #a58aff;
+      --gold: #f5c76b;
+      --white: #ffffff;
+      --muted: #aaa8bc;
+      --line: rgba(255,255,255,.09);
+      --radius: 22px;
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+      --space-1: 8px;
+      --space-2: 16px;
+      --space-3: 24px;
+      --space-4: 32px;
+      --space-5: 48px;
+      --space-6: 64px;
+      --space-7: 80px;
+      --container: 1160px;
+    }* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="THE KING STUDIO">
-<meta property="og:title" content="THE KING STUDIO | THE KING">
-<meta property="og:description" content="Ideas Become Reality. Discover technology, AI applications, games and music.">
-<meta property="og:url" content="https://the-king-studio.kingmah780.workers.dev/">
-<meta property="og:locale" content="fa_IR">
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
 
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="THE KING STUDIO">
-<meta name="twitter:description" content="Ideas Become Reality. Official website of THE KING STUDIO.">
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 50% 8%, rgba(128,85,255,.13), transparent 38%),
+        var(--bg);
+      color: var(--white);
+      font-family: Inter, Arial, sans-serif;
+      line-height: 1.6;
+    }
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "THE KING STUDIO",
-  "alternateName": "THE KING",
-  "url": "https://the-king-studio.kingmah780.workers.dev/",
-  "description": "Creative technology studio focused on AI applications, games, music and digital experiences."
-}
-</script>
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .16;
+      background-image: radial-gradient(rgba(255,255,255,.2) .6px, transparent .6px);
+      background-size: 25px 25px;
+      mask-image: linear-gradient(to bottom, black, transparent 75%);
+    }
 
-<style>
-:root{
---bg:#09080e;
---surface:#15121f;
---purple:#9563ff;
---gold:#d9b66d;
---text:#f7f4ff;
---muted:#aaa2ba;
---border:rgba(255,255,255,.09);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
-background:var(--bg);
-color:var(--text);
-font-family:Tahoma,Arial,sans-serif;
-line-height:1.9;
-overflow-x:hidden;
-}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer}
-.container{width:min(1120px,90%);margin:auto}
-.gold{color:var(--gold)}
-header{
-position:fixed;top:0;width:100%;z-index:100;
-background:rgba(9,8,14,.91);
-backdrop-filter:blur(18px);
-border-bottom:1px solid var(--border);
-}
-.navbar{
-height:76px;display:flex;align-items:center;
-justify-content:space-between;gap:20px;
-}
-.brand{
-display:flex;align-items:center;gap:10px;
-font-family:Arial,sans-serif;font-weight:900;
-letter-spacing:1px;white-space:nowrap;
-}
-.crown{
-width:40px;height:40px;display:grid;place-items:center;
-border:1px solid rgba(217,182,109,.4);
-border-radius:12px;color:var(--gold);font-size:23px;
-}
-.nav-links{display:flex;gap:24px;color:var(--muted);font-size:13px}
-.nav-links a:hover{color:var(--gold)}
-.nav-actions{display:flex;gap:9px}
-.nav-actions button{
-color:var(--text);background:var(--surface);
-border:1px solid var(--border);
-border-radius:11px;padding:8px 13px;
-}
-.menu-btn{display:none}
-.hero{
-min-height:730px;padding:145px 0 90px;
-display:flex;align-items:center;
-}
-.hero-grid{
-display:grid;grid-template-columns:1.1fr .9fr;
-align-items:center;gap:50px;
-}
-.eyebrow{
-display:inline-block;color:var(--gold);
-border:1px solid rgba(217,182,109,.3);
-border-radius:30px;padding:6px 15px;
-font-size:12px;margin-bottom:24px;
-}
-.hero h1{
-font-family:Arial,sans-serif;
-font-size:clamp(43px,7vw,78px);
-line-height:1.12;letter-spacing:-2px;
-margin-bottom:25px;
-}
-.hero h1 span{display:block;color:var(--gold)}
-.hero-description{
-color:var(--muted);font-size:15px;
-max-width:530px;margin-bottom:30px;
-}
-.hero-buttons{display:flex;flex-wrap:wrap;gap:12px}
-.btn{
-display:inline-flex;align-items:center;justify-content:center;
-padding:12px 23px;border-radius:12px;
-font-size:13px;font-weight:bold;
-border:1px solid var(--border);
-transition:.25s;
-}
-.btn-primary{
-color:#17111f;
-background:linear-gradient(120deg,#e4c47f,#b88d42);
-}
-.btn:hover{transform:translateY(-3px)}
-.btn-outline{background:var(--surface)}
-.hero-art{display:grid;place-items:center;min-height:390px}
-.orb{
-width:min(330px,75vw);aspect-ratio:1;
-border-radius:50%;display:grid;place-items:center;
-position:relative;
-background:radial-gradient(circle at 35% 30%,#30204c,#151020 60%,#0c0a12);
-border:1px solid rgba(217,182,109,.35);
-box-shadow:0 0 90px rgba(125,75,220,.2);
-}
-.orb:before{
-content:"";position:absolute;inset:-20px;
-border:1px solid rgba(217,182,109,.2);
-border-radius:50%;transform:rotate(-25deg) scaleY(.55);
-}
-.orb-crown{
-font-size:115px;color:var(--gold);
-filter:drop-shadow(0 0 25px rgba(217,182,109,.4));
-animation:float 4s ease-in-out infinite;
-}
-.orb-label{
-position:absolute;bottom:55px;
-font:12px Arial;letter-spacing:4px;color:var(--gold);
-}
-@keyframes float{
-0%,100%{transform:translateY(0)}
-50%{transform:translateY(-13px)}
-}
-section{padding:90px 0}
-.section-heading{
-text-align:center;max-width:680px;
-margin:0 auto 45px;
-}
-.small-title{
-color:var(--gold);font-size:12px;
-letter-spacing:2px;margin-bottom:12px;
-}
-.section-heading h2{font-size:34px;margin-bottom:12px}
-.section-heading p{color:var(--muted);font-size:14px}
-.category-grid{
-display:grid;grid-template-columns:repeat(3,1fr);gap:19px;
-}
-.category-card{
-padding:29px;min-height:235px;
-border:1px solid var(--border);
-border-radius:21px;
-background:linear-gradient(145deg,#191526,#100e17);
-transition:.3s;
-}
-.category-card:hover{
-transform:translateY(-7px);
-border-color:rgba(150,99,255,.5);
-}
-.category-icon{
-font-size:28px;color:var(--gold);
-margin-bottom:20px;
-}
-.category-card h3{font-size:19px;margin-bottom:10px}
-.category-card p{color:var(--muted);font-size:13px}
-.card-link{display:block;color:var(--gold);font-size:12px;margin-top:18px}
-.projects{background:linear-gradient(180deg,transparent,rgba(90,60,150,.06),transparent)}
-.project-card{
-display:grid;grid-template-columns:.8fr 1.2fr;
-gap:35px;align-items:center;padding:27px;
-border:1px solid var(--border);
-border-radius:24px;background:var(--surface);
-}
-.project-visual{
-min-height:270px;display:grid;place-items:center;
-border-radius:18px;
-background:radial-gradient(circle,rgba(150,99,255,.28),transparent 65%),#171222;
-}
-.phone{
-width:135px;height:230px;border:5px solid #393441;
-border-radius:25px;background:#100d18;
-display:flex;flex-direction:column;
-align-items:center;justify-content:center;gap:13px;
-transform:rotate(-7deg);
-}
-.phone-mascot{font-size:48px}
-.phone-name{color:var(--gold);font-weight:bold;font-size:12px}
-.phone-line{height:5px;width:65%;border-radius:10px;background:#49345e}
-.project-info .tag{
-display:inline-block;color:#b69aff;
-background:rgba(150,99,255,.1);
-border-radius:20px;padding:5px 12px;
-font-size:11px;margin-bottom:12px;
-}
-.project-info h3{font-size:30px;margin-bottom:10px}
-.project-info p{color:var(--muted);font-size:14px;margin-bottom:20px}
-.status{color:var(--gold);font-size:11px}
-.future-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
-.future-card{
-display:flex;gap:18px;align-items:center;
-padding:25px;border:1px solid var(--border);
-border-radius:19px;background:var(--surface);
-}
-.future-icon{font-size:30px;color:var(--gold)}
-.future-card h3{font-size:17px}
-.future-card p{font-size:12px;color:var(--muted)}
-.future-card .status{display:block;margin-top:8px}
-.about-box{
-padding:45px;text-align:center;
-border:1px solid var(--border);
-border-radius:24px;
-background:linear-gradient(120deg,rgba(150,99,255,.09),rgba(217,182,109,.04));
-}
-.about-box h2{font-size:30px;margin-bottom:15px}
-.about-box p{max-width:740px;margin:auto;color:var(--muted);font-size:14px}
-.values{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:25px}
-.value{
-padding:7px 17px;border:1px solid var(--border);
-border-radius:30px;color:var(--gold);font-size:12px;
-}
-.contact-box{
-padding:45px 20px;text-align:center;
-background:var(--surface);border:1px solid var(--border);
-border-radius:23px;
-}
-.contact-box h2{font-size:28px;margin-bottom:10px}
-.contact-box p{color:var(--muted);font-size:14px;margin-bottom:20px}
-.contact-placeholder{
-display:inline-block;border:1px dashed rgba(217,182,109,.4);
-border-radius:12px;padding:9px 18px;color:var(--gold);font-size:12px;
-}
-footer{border-top:1px solid var(--border);padding:27px 0;color:var(--muted);font-size:12px}
-.footer-inner{
-display:flex;justify-content:space-between;
-align-items:center;gap:15px;flex-wrap:wrap;
-}
-.footer-brand{font:bold 15px Arial;color:var(--gold);letter-spacing:2px}
-.reveal{opacity:0;transform:translateY(20px);transition:.7s}
-.reveal.visible{opacity:1;transform:translateY(0)}
-body.english{font-family:Arial,sans-serif;direction:ltr}
-body.english .brand,body.english .orb-label{letter-spacing:1px}
-@media(max-width:850px){
-.nav-links{gap:12px}
-.hero-grid{grid-template-columns:1fr;text-align:center}
-.hero-description{margin:0 auto 28px}
-.hero-buttons{justify-content:center}
-.category-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:650px){
-.navbar{height:68px}
-.brand{font-size:12px}
-.menu-btn{display:block}
-.nav-links{
-display:none;position:absolute;top:68px;left:5%;right:5%;
-padding:20px;background:#15121f;border:1px solid var(--border);
-border-radius:15px;flex-direction:column;gap:13px;
-}
-.nav-links.open{display:flex}
-.hero{min-height:auto;padding-top:125px}
-.hero h1{font-size:45px}
-section{padding:70px 0}
-.category-grid,.future-grid,.project-card{grid-template-columns:1fr}
-.project-info{text-align:center}
-.about-box{padding:28px 18px}
-.footer-inner{justify-content:center;text-align:center}
-}
-@media(prefers-reduced-motion:reduce){
-*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-}
-</style>
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img, svg {
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(var(--container), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 42px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: var(--gold);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+    }
+
+    .section-heading p {
+      max-width: 540px;
+      margin: 14px auto 0;
+      color: var(--muted);
+      font-size: .95rem;
+    }/* NAVIGATION */
+
+    .site-header {
+      position: fixed;
+      z-index: 100;
+      top: 18px;
+      left: 0;
+      width: 100%;
+      padding: 0 24px;
+    }
+
+    .navbar {
+      width: min(1000px, 100%);
+      min-height: 68px;
+      margin: auto;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(16,16,27,.76);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 12px 40px rgba(0,0,0,.2);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .9rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border: 1px solid rgba(245,199,107,.4);
+      border-radius: 11px;
+      color: var(--gold);
+      background: rgba(245,199,107,.08);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      color: #c9c7d5;
+      font-size: .82rem;
+      transition: color .25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      padding: 10px 17px;
+      border: 1px solid rgba(245,199,107,.35);
+      border-radius: 12px;
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: 700;
+      transition: .25s ease;
+    }
+
+    .nav-cta:hover {
+      color: var(--bg);
+      background: var(--gold);
+    }/* HERO */
+
+    .hero {
+      position: relative;
+      min-height: 760px;
+      padding: 155px 0 90px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      isolation: isolate;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(760px, 100%);
+      margin: auto;
+    }
+
+    .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 15px;
+      border: 1px solid rgba(245,199,107,.2);
+      border-radius: 100px;
+      color: var(--gold);
+      background: rgba(245,199,107,.055);
+      font-size: .72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero-label::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px var(--gold);
+    }
+
+    .hero h1 {
+      margin-top: 25px;
+      font-size: clamp(2.5rem, 7vw, 5.6rem);
+      line-height: 1.02;
+      font-weight: 800;
+      letter-spacing: -4px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-description {
+      max-width: 510px;
+      margin: 22px auto 0;
+      color: var(--muted);
+      font-size: clamp(.9rem, 2vw, 1.05rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 22px;
+      border: 1px solid transparent;
+      border-radius: 13px;
+      font-size: .85rem;
+      font-weight: 700;
+      transition: transform .25s ease, background .25s ease, border-color .25s ease;
+    }.button:hover {
+      transform: translateY(-3px);
+    }
+
+    .button-primary {
+      color: #17111f;
+      background: linear-gradient(135deg, #ffe09a, #e9b94f);
+      box-shadow: 0 8px 30px rgba(245,199,107,.17);
+    }
+
+    .button-primary:hover {
+      box-shadow: 0 12px 35px rgba(245,199,107,.28);
+    }
+
+    .button-secondary {
+      border-color: var(--line);
+      color: var(--white);
+      background: rgba(255,255,255,.035);
+    }
+
+    .button-secondary:hover {
+      border-color: rgba(165,138,255,.55);
+      background: rgba(128,85,255,.1);
+    }
+
+    /* THE KING ORB */
+
+    .orb-scene {
+      position: relative;
+      width: min(390px, 82vw);
+      aspect-ratio: 1;
+      margin: 65px auto 0;
+      display: grid;
+      place-items: center;
+      isolation: isolate;
+    }
+
+    .orb-glow {
+      position: absolute;
+      inset: 8%;
+      z-index: -2;
+      border-radius: 50%;
+      background: #7542ff;
+      filter: blur(75px);
+      opacity: .32;
+    }
+
+    .orb {
+      position: relative;
+      width: 68%;
+      aspect-ratio: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(207,190,255,.48);
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 32% 23%, rgba(255,255,255,.35), transparent 13%),
+        radial-gradient(circle at 30% 22%, #a88aff, #6940d9 38%, #32156e 76%, #160c35);
+      box-shadow:
+        inset -18px -22px 45px rgba(0,0,0,.48),
+        inset 12px 12px 30px rgba(255,255,255,.13),
+        0 0 55px rgba(128,85,255,.35);
+    }
+
+    .orb::after {
+      content: "";
+      position: absolute;
+      inset: 8%;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      pointer-events: none;
+    }.orb-crown {
+      position: relative;
+      z-index: 3;
+      color: var(--gold);
+      font-size: clamp(2.2rem, 6vw, 3.2rem);
+      line-height: 1;
+      filter: drop-shadow(0 3px 12px rgba(245,199,107,.45));
+    }
+
+    .orb-name {
+      position: relative;
+      z-index: 3;
+      color: #ffe4a2;
+      font-size: clamp(.7rem, 2vw, .92rem);
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-align: center;
+      text-shadow: 0 2px 12px rgba(0,0,0,.65);
+      white-space: nowrap;
+    }
+
+    .orb-caption {
+      position: relative;
+      z-index: 3;
+      color: rgba(255,255,255,.75);
+      font-size: .52rem;
+      letter-spacing: 3px;
+    }
+
+    /* ORBIT RINGS — behind the logo */
+
+    .orbit {
+      position: absolute;
+      z-index: -1;
+      width: 100%;
+      height: 35%;
+      border: 1px solid rgba(245,199,107,.8);
+      border-radius: 50%;
+      box-shadow: 0 0 14px rgba(245,199,107,.12);
+      pointer-events: none;
+    }
+
+    .orbit-one {
+      transform: rotate(-24deg);
+      animation: orbitOne 12s linear infinite;
+    }
+
+    .orbit-two {
+      width: 108%;
+      height: 47%;
+      border-color: rgba(245,199,107,.5);
+      transform: rotate(55deg);
+      animation: orbitTwo 16s linear infinite;
+    }
+
+    .orbit-three {
+      width: 112%;
+      height: 57%;
+      border-color: rgba(165,138,255,.65);
+      transform: rotate(82deg);
+      animation: orbitThree 20s linear infinite;
+    }
+
+    .orbit-dot {
+      position: absolute;
+      top: 50%;
+      right: -5px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 14px var(--gold);
+    }@keyframes orbitOne {
+      from { rotate: 0deg; }
+      to { rotate: 360deg; }
+    }
+
+    @keyframes orbitTwo {
+      from { rotate: 0deg; }
+      to { rotate: -360deg; }
+    }
+
+    @keyframes orbitThree {
+      from { rotate: 0deg; }
+      to { rotate: 360deg; }
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 25px;
+      left: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: #777488;
+      font-size: .65rem;
+      letter-spacing: 2px;
+      transform: translateX(-50%);
+    }
+
+    .scroll-indicator span {
+      width: 1px;
+      height: 32px;
+      background: linear-gradient(var(--gold), transparent);
+    }
+
+    /* FEATURE CARDS */
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feature-card {
+      position: relative;
+      min-height: 215px;
+      padding: 28px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+      box-shadow: var(--shadow);
+      transition: transform .3s ease, border-color .3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(165,138,255,.45);
+    }.feature-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      border: 1px solid rgba(245,199,107,.2);
+      border-radius: 15px;
+      color: var(--gold);
+      background: rgba(245,199,107,.07);
+      font-size: 1.35rem;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 8px;
+      font-size: 1.08rem;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: .86rem;
+    }
+
+    .feature-card::after {
+      content: "";
+      position: absolute;
+      right: -35px;
+      bottom: -65px;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: rgba(128,85,255,.12);
+      filter: blur(30px);
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      min-height: 265px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      transition: transform .3s ease, border-color .3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(245,199,107,.38);
+    }
+
+    .project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .project-tag {
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      border-radius: 50px;
+      color: var(--gold);
+      font-size: .68rem;
+    }.project-symbol {
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      border-radius: 19px;
+      color: var(--purple-light);
+      background: rgba(128,85,255,.12);
+      font-size: 1.8rem;
+    }
+
+    .project-card h3 {
+      margin-top: 30px;
+      font-size: 1.35rem;
+    }
+
+    .project-card p {
+      max-width: 430px;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: .87rem;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      color: var(--gold);
+      font-size: .82rem;
+      font-weight: 700;
+    }
+
+    .project-link span {
+      transition: transform .2s ease;
+    }
+
+    .project-link:hover span {
+      transform: translateX(-4px);
+    }
+
+    /* ABOUT */
+
+    .about-panel {
+      position: relative;
+      padding: 55px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(128,85,255,.18), transparent 35%),
+        linear-gradient(135deg, #171525, #10101a);
+      box-shadow: var(--shadow);
+    }
+
+    .about-panel h2 {
+      max-width: 650px;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -1px;
+    }
+
+    .about-panel h2 span {
+      color: var(--gold);
+    }
+
+    .about-panel p {
+      max-width: 600px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .95rem;
+    }.about-decoration {
+      position: absolute;
+      top: -90px;
+      right: -70px;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(245,199,107,.16);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 25px rgba(245,199,107,.025),
+        0 0 0 50px rgba(245,199,107,.02);
+      pointer-events: none;
+    }
+
+    /* CONTACT */
+
+    .contact-panel {
+      padding: 55px 28px;
+      border: 1px solid rgba(245,199,107,.2);
+      border-radius: 26px;
+      background: linear-gradient(135deg, rgba(128,85,255,.12), rgba(245,199,107,.045));
+      text-align: center;
+    }
+
+    .contact-panel h2 {
+      font-size: clamp(1.8rem, 4vw, 2.7rem);
+    }
+
+    .contact-panel p {
+      max-width: 500px;
+      margin: 13px auto 25px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-copy {
+      color: #777488;
+      font-size: .75rem;
+    }
+
+    .footer-brand {
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }/* REVEAL ANIMATION */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 { transition-delay: .1s; }
+    .delay-2 { transition-delay: .2s; }
+    .delay-3 { transition-delay: .3s; }
+
+    /* RESPONSIVE — TABLET */
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 16px;
+      }
+
+      .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-panel {
+        padding: 42px;
+      }
+    }
+
+    /* RESPONSIVE — MOBILE */
+
+    @media (max-width: 650px) {
+      .site-header {
+        top: 10px;
+        padding: 0 12px;
+      }
+
+      .navbar {
+        min-height: 60px;
+        padding: 9px 12px;
+      }
+
+      .brand {
+        font-size: .75rem;
+      }
+
+      .brand-mark {
+        width: 31px;
+        height: 31px;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 12px;
+        left: 12px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: rgba(16,16,27,.97);
+        box-shadow: var(--shadow);
+      }.nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 13px;
+        border-radius: 10px;
+      }
+
+      .nav-links a:hover {
+        background: rgba(128,85,255,.1);
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        width: 40px;
+        height: 40px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 11px;
+        color: var(--white);
+        background: rgba(255,255,255,.04);
+        cursor: pointer;
+      }
+
+      .hero {
+        min-height: 700px;
+        padding-top: 135px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2px;
+      }
+
+      .orb-scene {
+        width: min(340px, 85vw);
+        margin-top: 55px;
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .feature-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-card {
+        min-height: 185px;
+      }
+
+      .about-panel {
+        padding: 32px 24px;
+      }
+
+      .contact-panel {
+        padding: 40px 20px;
+      }.footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .container {
+        width: calc(100% - 30px);
+      }
+
+      .hero h1 {
+        font-size: 2.35rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .orb-scene {
+        width: 78vw;
+      }
+
+      .orb-name {
+        font-size: .62rem;
+        letter-spacing: 1px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
 </head>
+<body><header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <span class="brand-mark">♛</span>
+        <span>THE KING STUDIO</span>
+      </a>
 
-<body>
-<header>
-<div class="container navbar">
-<a href="#home" class="brand"><span class="crown">♛</span><span>THE KING STUDIO</span></a>
-<nav class="nav-links" id="navLinks">
-<a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-<a href="#apps" data-fa="اپلیکیشن‌ها" data-en="Apps">اپلیکیشن‌ها</a>
-<a href="#games" data-fa="بازی‌ها" data-en="Games">بازی‌ها</a>
-<a href="#music" data-fa="موسیقی" data-en="Music">موسیقی</a>
-<a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
-<a href="#contact" data-fa="تماس" data-en="Contact">تماس</a>
-</nav>
-<div class="nav-actions">
-<button id="languageBtn">EN</button>
-<button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
-</div>
-</div>
-</header>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
 
-<main>
-<section class="hero" id="home">
-<div class="container hero-grid">
-<div>
-<div class="eyebrow" data-fa="استودیوی خلاقیت و فناوری" data-en="Creative Technology Studio">استودیوی خلاقیت و فناوری</div>
-<h1>THE KING <span>STUDIO.</span></h1>
-<p class="hero-description" data-fa="ما ایده‌های تازه را به اپلیکیشن‌ها، بازی‌ها، تجربه‌های دیجیتال و آثار هنری تبدیل می‌کنیم." data-en="We transform fresh ideas into applications, games, digital experiences and creative works.">ما ایده‌های تازه را به اپلیکیشن‌ها، بازی‌ها، تجربه‌های دیجیتال و آثار هنری تبدیل می‌کنیم.</p>
-<div class="hero-buttons">
-<a href="#apps" class="btn btn-primary" data-fa="مشاهده پروژه‌ها ←" data-en="Explore Projects →">مشاهده پروژه‌ها ←</a>
-<a href="#about" class="btn btn-outline" data-fa="درباره استودیو" data-en="About Studio">درباره استودیو</a>
-</div>
-</div>
-<div class="hero-art">
-<div class="orb">
-<div class="orb-crown">♛</div>
-<div class="orb-label">THE KING STUDIO</div>
-</div>
-</div>
-</div>
-</section>
+      <a class="nav-cta" href="#contact">Let's Connect</a>
 
-<section id="explore">
-<div class="container">
-<div class="section-heading reveal">
-<div class="small-title" data-fa="دنیای ما" data-en="OUR WORLD">دنیای ما</div>
-<h2 data-fa="سه مسیر، یک چشم‌انداز" data-en="Three Paths. One Vision.">سه مسیر، یک چشم‌انداز</h2>
-<p data-fa="فناوری، بازی و موسیقی؛ سه دنیایی که در THE KING STUDIO به هم می‌رسند." data-en="Technology, gaming and music — three worlds coming together at THE KING STUDIO.">فناوری، بازی و موسیقی؛ سه دنیایی که در THE KING STUDIO به هم می‌رسند.</p>
-</div>
-<div class="category-grid">
-<a href="#apps" class="category-card reveal">
-<div class="category-icon">✦</div>
-<h3 data-fa="فناوری و اپلیکیشن" data-en="Technology & Apps">فناوری و اپلیکیشن</h3>
-<p data-fa="ساخت ابزارهای دیجیتال کاربردی و تجربه‌های هوشمند." data-en="Building useful digital tools and intelligent experiences.">ساخت ابزارهای دیجیتال کاربردی و تجربه‌های هوشمند.</p>
-<span class="card-link" data-fa="مشاهده اپلیکیشن‌ها ←" data-en="Explore Apps →">مشاهده اپلیکیشن‌ها ←</span>
-</a>
-<a href="#games" class="category-card reveal">
-<div class="category-icon">♜</div>
-<h3 data-fa="بازی و سرگرمی" data-en="Games & Entertainment">بازی و سرگرمی</h3>
-<p data-fa="خلق دنیاها، شخصیت‌ها و تجربه‌های تعاملی." data-en="Creating worlds, characters and interactive experiences.">خلق دنیاها، شخصیت‌ها و تجربه‌های تعاملی.</p>
-<span class="card-link" data-fa="مشاهده بازی‌ها ←" data-en="Explore Games →">مشاهده بازی‌ها ←</span>
-</a>
-<a href="#music" class="category-card reveal">
-<div class="category-icon">♫</div>
-<h3 data-fa="موسیقی و هنر" data-en="Music & Art">موسیقی و هنر</h3>
-<p data-fa="پروژه‌های صوتی و هنری با هویتی مستقل." data-en="Audio and artistic projects with their own identity.">پروژه‌های صوتی و هنری با هویتی مستقل.</p>
-<span class="card-link" data-fa="مشاهده آثار ←" data-en="Explore Music →">مشاهده آثار ←</span>
-</a>
-</div>
-</div>
-</section>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+    </nav>
+  </header>
 
-<section class="projects" id="apps">
-<div class="container">
-<div class="section-heading reveal">
-<div class="small-title" data-fa="محصولات ما" data-en="OUR PRODUCTS">محصولات ما</div>
-<h2 data-fa="اپلیکیشن‌ها" data-en="Our Apps">اپلیکیشن‌ها</h2>
-<p data-fa="ابزارهایی برای یادگیری، خلاقیت و زندگی دیجیتال." data-en="Tools for learning, creativity and digital life.">ابزارهایی برای یادگیری، خلاقیت و زندگی دیجیتال.</p>
-</div>
-<article class="project-card reveal">
-<div class="project-visual">
-<div class="phone">
-<div class="phone-mascot">🤖</div>
-<div class="phone-name">LINGO AI</div>
-<div class="phone-line"></div>
-<div class="phone-line"></div>
-</div>
-</div>
-<div class="project-info">
-<span class="tag">AI · EDUCATION · LANGUAGE</span>
-<h3>Lingo AI</h3>
-<p data-fa="پروژه یادگیری زبان با کمک هوش مصنوعی؛ با هدف ساخت تجربه‌ای ساده‌تر، تعاملی‌تر و جذاب‌تر برای یادگیری." data-en="An AI-powered language learning project designed to make learning simpler, more interactive and more engaging.">پروژه یادگیری زبان با کمک هوش مصنوعی؛ با هدف ساخت تجربه‌ای ساده‌تر، تعاملی‌تر و جذاب‌تر برای یادگیری.</p>
-<span class="status" data-fa="در حال توسعه" data-en="In Development">در حال توسعه</span>
-</div>
-</article>
-</div>
-</section>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content container">
+        <div class="hero-label">Ideas Become Reality</div>
 
-<section id="games">
-<div class="container">
-<div class="section-heading reveal">
-<div class="small-title" data-fa="دنیای بازی" data-en="GAME WORLD">دنیای بازی</div>
-<h2 data-fa="بازی‌هایی که در راه‌اند" data-en="Worlds Yet to Come">بازی‌هایی که در راه‌اند</h2>
-<p data-fa="ایده‌های تازه برای دنیاهایی که هنوز ساخته نشده‌اند." data-en="Fresh ideas for worlds waiting to be created.">ایده‌های تازه برای دنیاهایی که هنوز ساخته نشده‌اند.</p>
-</div>
-<div class="future-grid">
-<div class="future-card reveal">
-<div class="future-icon">🎮</div>
-<div>
-<h3 data-fa="پروژه‌های بازی" data-en="Game Projects">پروژه‌های بازی</h3>
-<p data-fa="ایده‌ها و بازی‌های در دست طراحی." data-en="Ideas and games currently in concept development.">ایده‌ها و بازی‌های در دست طراحی.</p>
-<span class="status" data-fa="به‌زودی" data-en="Coming Soon">به‌زودی</span>
-</div>
-</div>
-<div class="future-card reveal">
-<div class="future-icon">🌌</div>
-<div>
-<h3 data-fa="دنیاهای تعاملی" data-en="Interactive Worlds">دنیاهای تعاملی</h3>
-<p data-fa="تجربه‌های تازه در دنیای بازی و سرگرمی." data-en="New experiences in gaming and entertainment.">تجربه‌های تازه در دنیای بازی و سرگرمی.</p>
-<span class="status" data-fa="در حال برنامه‌ریزی" data-en="Planned">در حال برنامه‌ریزی</span>
-</div>
-</div>
-</div>
-</div>
-</section>
+        <h1>Beyond Ideas.<br><span>Beyond Limits.</span></h1>
 
-<section class="projects" id="music">
-<div class="container">
-<div class="section-heading reveal">
-<div class="small-title" data-fa="صدا و احساس" data-en="SOUND & FEELING">صدا و احساس</div>
-<h2 data-fa="موسیقی و آثار هنری" data-en="Music & Creative Works">موسیقی و آثار هنری</h2>
-<p data-fa="بخشی از هویت استودیو که در آن صدا و خلاقیت به هم می‌رسند." data-en="A part of our identity where sound meets creativity.">بخشی از هویت استودیو که در آن صدا و خلاقیت به هم می‌رسند.</p>
-</div>
-<div class="future-grid">
-<div class="future-card reveal">
-<div class="future-icon">♫</div>
-<div>
-<h3 data-fa="پروژه‌های موسیقی" data-en="Music Projects">پروژه‌های موسیقی</h3>
-<p data-fa="آثار صوتی و موسیقی اختصاصی استودیو." data-en="Original audio and music projects from the studio.">آثار صوتی و موسیقی اختصاصی استودیو.</p>
-<span class="status" data-fa="به‌زودی" data-en="Coming Soon">به‌زودی</span>
-</div>
-</div>
-<div class="future-card reveal">
-<div class="future-icon">✧</div>
-<div>
-<h3 data-fa="هنر دیجیتال" data-en="Digital Art">هنر دیجیتال</h3>
-<p data-fa="آزمایش ایده‌های بصری و هنری." data-en="Exploring visual and artistic ideas.">آزمایش ایده‌های بصری و هنری.</p>
-<span class="status" data-fa="در حال برنامه‌ریزی" data-en="Planned">در حال برنامه‌ریزی</span>
-</div>
-</div>
-</div>
-</div>
-</section>
+        <p class="hero-description">
+          A creative technology studio building digital experiences,
+          intelligent tools and new possibilities.
+        </p>
 
-<section id="about">
-<div class="container">
-<div class="about-box reveal">
-<div class="small-title" data-fa="داستان ما" data-en="OUR STORY">داستان ما</div>
-<h2>THE KING STUDIO</h2>
-<p data-fa="THE KING STUDIO یک برند خلاق در حوزه فناوری، بازی و هنر دیجیتال است. هدف ما تبدیل ایده‌های تازه به پروژه‌هایی با هویت مستقل، طراحی دقیق و تجربه‌ای به‌یادماندنی است." data-en="THE KING STUDIO is a creative brand focused on technology, games and digital art. Our goal is to turn fresh ideas into projects with their own identity, thoughtful design and memorable experiences.">THE KING STUDIO یک برند خلاق در حوزه فناوری، بازی و هنر دیجیتال است. هدف ما تبدیل ایده‌های تازه به پروژه‌هایی با هویت مستقل، طراحی دقیق و تجربه‌ای به‌یادماندنی است.</p>
-<div class="values">
-<span class="value" data-fa="خلاقیت" data-en="Creativity">خلاقیت</span>
-<span class="value" data-fa="فناوری" data-en="Technology">فناوری</span>
-<span class="value" data-fa="هنر" data-en="Art">هنر</span>
-<span class="value" data-fa="نوآوری" data-en="Innovation">نوآوری</span>
-</div>
-</div>
-</div>
-</section>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore Projects <span>↗</span></a>
+          <a class="button button-secondary" href="#about">Discover Our Vision</a>
+        </div>
 
-<section id="contact">
-<div class="container">
-<div class="contact-box reveal">
-<div class="small-title" data-fa="در ارتباط باشیم" data-en="GET IN TOUCH">در ارتباط باشیم</div>
-<h2 data-fa="ایده‌ای برای همکاری داری؟" data-en="Have an Idea?">ایده‌ای برای همکاری داری؟</h2>
-<p data-fa="اطلاعات تماس رسمی THE KING STUDIO به‌زودی در این بخش قرار می‌گیرد." data-en="Official contact details for THE KING STUDIO will be added here soon.">اطلاعات تماس رسمی THE KING STUDIO به‌زودی در این بخش قرار می‌گیرد.</p>
-<span class="contact-placeholder" data-fa="اطلاعات تماس به‌زودی اضافه می‌شود" data-en="Contact details coming soon">اطلاعات تماس به‌زودی اضافه می‌شود</span>
-</div>
-</div>
-</section>
-</main>
+        <div class="orb-scene" aria-label="THE KING STUDIO logo">
+          <div class="orb-glow"></div>
+          <div class="orbit orbit-one"><span class="orbit-dot"></span></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
 
-<footer>
-<div class="container footer-inner">
-<div class="footer-brand">♛ THE KING STUDIO</div>
-<div data-fa="© تمامی حقوق برای THE KING STUDIO محفوظ است." data-en="© All rights reserved by THE KING STUDIO.">© تمامی حقوق برای THE KING STUDIO محفوظ است.</div>
-<div class="gold">Ideas Become Reality.</div>
-</div>
-</footer>
+          <div class="orb">
+            <div class="orb-crown">♛</div>
+            <div class="orb-name">THE KING STUDIO</div>
+            <div class="orb-caption">IDEAS BECOME REALITY</div>
+          </div>
+        </div>
+      </div>
 
-<script>
-let currentLanguage="fa";
-const languageBtn=document.getElementById("languageBtn");
-const navLinks=document.getElementById("navLinks");
-const menuBtn=document.getElementById("menuBtn");
+      <a class="scroll-indicator" href="#services">
+        SCROLL
+        <span></span>
+      </a>
+    </section>navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
 
-function setLanguage(language){
-currentLanguage=language;
-document.documentElement.lang=language;
-document.documentElement.dir=language==="fa"?"rtl":"ltr";
-document.body.classList.toggle("english",language==="en");
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-document.querySelectorAll("[data-fa][data-en]").forEach(el=>{
-el.textContent=el.getAttribute("data-"+language);
-});
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
 
-languageBtn.textContent=language==="fa"?"EN":"FA";
-}
-
-languageBtn.addEventListener("click",()=>{
-setLanguage(currentLanguage==="fa"?"en":"fa");
-});
-
-menuBtn.addEventListener("click",()=>{
-navLinks.classList.toggle("open");
-menuBtn.textContent=navLinks.classList.contains("open")?"×":"☰";
-});
-
-document.querySelectorAll(".nav-links a").forEach(link=>{
-link.addEventListener("click",()=>{
-navLinks.classList.remove("open");
-menuBtn.textContent="☰";
-});
-});
-
-if("IntersectionObserver" in window){
-const observer=new IntersectionObserver(entries=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){
-entry.target.classList.add("visible");
-observer.unobserve(entry.target);
-}
-});
-},{threshold:.12});
-
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-}else{
-document.querySelectorAll(".reveal").forEach(el=>el.classList.add("visible"));
-}
-
-setLanguage("fa");
-</script>
+    document.querySelectorAll(".reveal").forEach(element => {
+      revealObserver.observe(element);
+    });
+  </script>
 </body>
 </html>
